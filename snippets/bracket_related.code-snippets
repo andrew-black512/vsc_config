@@ -1,0 +1,17 @@
+{
+	"Bracket (": {
+		"prefix": "z(",
+		"body": [
+			"("
+		],
+		"description": "produce a ( avoid (  ) "
+	} 
+	,
+	"Bracket [": {
+		"prefix": "z[",
+		"body": [
+			"["
+		],
+		"description": "produce a [  "
+	} 
+}
